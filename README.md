@@ -97,4 +97,20 @@ Availability data by JustWatch.
 
 Licensed under Apache-2.0.
 
+<details>
+<summary>❄</summary>
+
+```text
+┌────────────────────────────┐
+│ CH 24   18:45      TONIGHT │
+│  *     .        *      .   │
+│     .      *  .     *      │
+│  ▁▂▁▁▃▁▁▂▁▁▁▃▁▂▁▁▁▂▁▁▃▁▁▂  │
+└────────────────────────────┘
+```
+
+One shot, no cut, filmed from a moving sleigh. Every third pick comes from outside your usual countries. This one is just from outside.
+
+</details>
+
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents[.](.github/egg/tv.stl "Zapping needs a set with rabbit ears. Strictly they are hare ears: longer, and they pick up channels you did not choose.")</sub>
