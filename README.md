@@ -99,6 +99,10 @@ Licensed under Apache-2.0.
 
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
 
+---
+
+## Easter egg
+
 <img src=".github/egg/xmas.svg" width="100%" alt="┌────────────────────────────┐
 │ CH 24   18:45      TONIGHT │
 │  *     .        *      .   │
