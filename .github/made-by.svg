@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" role="img" aria-labelledby="t"><title id="t">Designed and built by Ivan Zaitsev, founder of Fabrique Futur. github.com/zaitsew, zaitsew.com, fafutur.com</title>
+<style>
+.sf{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif}
+.s{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',Inter,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.g{animation:g 11s cubic-bezier(.45,0,.25,1) 1.5s infinite;transform:translateX(-260px)}
+@keyframes g{0%{transform:translateX(-260px)}38%,100%{transform:translateX(1060px)}}
+.d{animation:d 11s ease-in-out 1.5s infinite}
+@keyframes d{0%,30%,60%,100%{opacity:.55}42%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="c"><rect width="880" height="150" rx="14"/></clipPath>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#c9a46b" stop-opacity="0"/><stop offset=".5" stop-color="#f1ece0" stop-opacity=".16"/><stop offset="1" stop-color="#c9a46b" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="880" height="150" rx="14" fill="#0e0d0c"/>
+<g clip-path="url(#c)"><g class="g"><rect x="0" y="-40" width="140" height="230" fill="url(#sh)" transform="skewX(-22)"/></g></g>
+<rect x="9.5" y="9.5" width="861" height="131" rx="8" fill="none" stroke="#c9a46b" stroke-opacity=".42"/>
+<rect x="14.5" y="14.5" width="851" height="121" rx="5" fill="none" stroke="#c9a46b" stroke-opacity=".16"/>
+<circle cx="84" cy="75" r="43" fill="#181614" stroke="#c9a46b" stroke-opacity=".7"/>
+<circle cx="84" cy="75" r="37" fill="none" stroke="#c9a46b" stroke-opacity=".25" stroke-dasharray="1.5 3.5"/>
+<text class="sf" x="82" y="91" text-anchor="middle" font-size="50" font-style="italic" fill="#c9a46b">ff</text>
+<text class="s" x="156" y="51" font-size="15" letter-spacing="2.6" font-weight="600" fill="#c9a46b">DESIGNED &amp; BUILT BY</text>
+<text class="sf" x="154" y="92" font-size="40" fill="#f1ece0">Ivan Zaitsev</text>
+<text class="sf" x="156" y="120" font-size="19" font-style="italic" fill="#c9c3b3">founder of Fabrique Futur</text>
+<path class="d" d="M612 40V110" stroke="#c9a46b" stroke-opacity=".55"/>
+<g class="m" font-size="17" fill="#c9c3b3">
+<text x="658" y="54">github.com/zaitsew</text>
+<text x="658" y="81">zaitsew.com</text>
+<text x="658" y="108">fafutur.com</text>
+</g>
+<g fill="#c9a46b"><circle cx="640" cy="48" r="2"/><circle cx="640" cy="75" r="2"/><circle cx="640" cy="102" r="2"/></g>
+</svg>

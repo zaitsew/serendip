@@ -110,3 +110,12 @@ Licensed under Apache-2.0.
 │  ▁▂▁▁▃▁▁▂▁▁▁▃▁▂▁▁▁▂▁▁▃▁▁▂  │
 └────────────────────────────┘
 One shot, no cut, filmed from a moving sleigh. Every third pick comes from outside your usual countries. This one is just from outside.">
+
+---
+
+<p align="center">
+  <a href="https://zaitsew.com"><img src=".github/made-by.svg" width="100%" alt="Designed and built by Ivan Zaitsev, founder of Fabrique Futur"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/zaitsew">github.com/zaitsew</a> · <a href="https://zaitsew.com">zaitsew.com</a> · <a href="https://fafutur.com">fafutur.com</a>
+</p>
