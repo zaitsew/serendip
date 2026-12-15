@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" role="img" aria-labelledby="t"><title id="t">Designed and built by Ivan Zaitsev, founder of Fabrique Futur. github.com/zaitsew, zaitsew.com, fafutur.com</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" role="img" aria-labelledby="t"><title id="t">Designed and built by Ivan Zaitsew, founder of Fabrique Futur. github.com/zaitsew, zaitsew.com, fafutur.com</title>
 <style>
 .sf{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif}
 .s{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',Inter,'Segoe UI',Helvetica,Arial,sans-serif}
@@ -21,7 +21,7 @@
 <circle cx="84" cy="75" r="37" fill="none" stroke="#c9a46b" stroke-opacity=".25" stroke-dasharray="1.5 3.5"/>
 <text class="sf" x="82" y="91" text-anchor="middle" font-size="50" font-style="italic" fill="#c9a46b">ff</text>
 <text class="s" x="156" y="51" font-size="15" letter-spacing="2.6" font-weight="600" fill="#c9a46b">DESIGNED &amp; BUILT BY</text>
-<text class="sf" x="154" y="92" font-size="40" fill="#f1ece0">Ivan Zaitsev</text>
+<text class="sf" x="154" y="92" font-size="40" fill="#f1ece0">Ivan Zaitsew</text>
 <text class="sf" x="156" y="120" font-size="19" font-style="italic" fill="#c9c3b3">founder of Fabrique Futur</text>
 <path class="d" d="M612 40V110" stroke="#c9a46b" stroke-opacity=".55"/>
 <g class="m" font-size="17" fill="#c9c3b3">
