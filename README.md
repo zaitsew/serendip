@@ -113,6 +113,8 @@ One shot, no cut, filmed from a moving sleigh. Every third pick comes from outsi
 
 ---
 
+## Made by
+
 <p align="center">
   <a href="https://zaitsew.com"><img src=".github/made-by.svg" width="100%" alt="Designed and built by Ivan Zaitsew, founder of Fabrique Futur"></a>
 </p>
