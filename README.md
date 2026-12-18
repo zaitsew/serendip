@@ -95,8 +95,6 @@ npm run dev -- -H 0.0.0.0         # open http://localhost:3000 and sign in with 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 Availability data by JustWatch.
 
-Licensed under Apache-2.0.
-
 ## Licence
 
 Code: Apache-2.0 ([LICENSE](LICENSE)).
