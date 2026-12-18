@@ -97,7 +97,9 @@ Availability data by JustWatch.
 
 Licensed under Apache-2.0.
 
-<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
+## Licence
+
+Code: Apache-2.0 ([LICENSE](LICENSE)).
 
 ---
 
