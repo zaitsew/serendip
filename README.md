@@ -99,9 +99,8 @@ Availability data by JustWatch.
 
 Code: Apache-2.0 ([LICENSE](LICENSE)).
 
----
-
-## Easter egg
+<details>
+<summary>🎄</summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="┌────────────────────────────┐
 │ CH 24   18:45      TONIGHT │
@@ -110,6 +109,8 @@ Code: Apache-2.0 ([LICENSE](LICENSE)).
 │  ▁▂▁▁▃▁▁▂▁▁▁▃▁▂▁▁▁▂▁▁▃▁▁▂  │
 └────────────────────────────┘
 One shot, no cut, filmed from a moving sleigh. Every third pick comes from outside your usual countries. This one is just from outside.">
+
+</details>
 
 ---
 
