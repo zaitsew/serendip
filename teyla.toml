@@ -11,7 +11,7 @@ platforms = ["web"]
 primary = "web"                         # one web app: /tv in the Xiaomi Google TV browser, same page on the iPhone
 identity = "shared-key"
 tenancy = "single"                      # one owner, one SQLite file
-backend = "local-mac"                   # S3 moves it to the droplet
+backend = "droplet:fabrique-apps-1"     # container srv-serendip-1, data in /srv/serendip/data; ./scripts/deploy.sh ships it
 llm = "none"                            # ranking and clustering are deterministic; no model anywhere
 first_run = "sign-in"
 sample_data = "labelled"                # no TMDB token: a banner says "Sample catalog — add TMDB_READ_TOKEN"; no YOUTUBE_API_KEY: Detour says "Sample — add YOUTUBE_API_KEY"
@@ -20,7 +20,7 @@ secrets = ["SERENDIP_OWNER_KEY", "TMDB_READ_TOKEN", "YOUTUBE_API_KEY", "GOOGLE_O
 cost_cap = ""
 
 [productize.distribution]
-web = "none"                            # local Mac for now; droplet in S3
+web = "droplet"                         # https://serendip.fabriquefutur.com (Caddy on the shared droplet)
 
 [[check]]
 name = "first-run check passes on a clean machine"
