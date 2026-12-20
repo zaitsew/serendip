@@ -104,7 +104,7 @@ Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.m
 Code: Apache-2.0 ([LICENSE](LICENSE)).
 
 <details>
-<summary>🎄</summary>
+<summary>🎄 <b>18:45. What is on channel 24?</b></summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="┌────────────────────────────┐
 │ CH 24   18:45      TONIGHT │
