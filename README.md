@@ -21,7 +21,7 @@ It works like zapping TV channels, not like a grid. It is an alpha with one owne
 - **Channels.** Tonight, Outside your usual, and themed ones built from the data.
 - **Lean-back view** (`/tv`). D-pad remote and touch. Two layouts for review: `?v=a` and `?v=b`.
 - **Evening log** (`/log`). What you watched, from where, how much you enjoyed it, minutes to choose.
-- **Usage probe.** `./check.sh usage` prints counters.
+- **Usage probe.** `./check.sh usage` prints counters from `./data/serendip.db`, else from the live store on the droplet (read-only, over ssh). `usage_probe=unreachable` and a reason when neither answers.
 - **Sample mode.** Without `YOUTUBE_API_KEY`, Detour shows six labelled cards that do not play.
 - **No LLM anywhere.** Official Google APIs only.
 
